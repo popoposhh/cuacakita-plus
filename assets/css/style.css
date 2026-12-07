@@ -1,1 +1,103 @@
-/* CuacaKita+ style */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1220;
+    color: #ffffff;
+    padding: 16px;
+}
+
+.app {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+h1 {
+    margin-bottom: 16px;
+}
+
+h3 {
+    margin: 24px 0 12px;
+}
+
+.card-utama {
+    background: #1a3a66;
+    border-radius: 20px;
+    padding: 24px;
+}
+
+#suhu {
+    font-size: 56px;
+    margin: 8px 0;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #3b5b8c;
+}
+
+.info div {
+    display: flex;
+    flex-direction: column;
+}
+
+.info strong {
+    font-size: 24px;
+}
+
+.info span {
+    font-size: 14px;
+    color: #c5d3ea;
+}
+
+.jam {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    text-align: center;
+}
+
+.jam div {
+    flex: 1;
+    background: #16233b;
+    border-radius: 12px;
+    padding: 12px 6px;
+}
+
+.jam b {
+    font-size: 20px;
+}
+
+.kota {
+    list-style: none;
+}
+
+.kota li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #22314d;
+}
+
+.kota span {
+    color: #aab8d0;
+}
+
+@media (max-width: 480px) {
+    #suhu {
+        font-size: 44px;
+    }
+
+    .info strong {
+        font-size: 20px;
+    }
+}
