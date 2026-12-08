@@ -101,3 +101,162 @@ h3 {
         font-size: 20px;
     }
 }
+
+
+/* ==================================
+   FITUR PENCARIAN LOKASI
+================================== */
+
+.pencarian {
+    margin: 20px 0;
+}
+
+.pencarian h3 {
+    margin-top: 0;
+}
+
+#form-pencarian {
+    display: flex;
+    gap: 8px;
+}
+
+#input-lokasi {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #3b5b8c;
+    border-radius: 10px;
+    background: #16233b;
+    color: white;
+    font-size: 14px;
+}
+
+#input-lokasi::placeholder {
+    color: #aab8d0;
+}
+
+#form-pencarian button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    background: #3b82f6;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#form-pencarian button:hover {
+    background: #2563eb;
+}
+
+
+/* ==================================
+   HASIL PENCARIAN
+================================== */
+
+#hasil-pencarian {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 10px;
+}
+
+.hasil-lokasi {
+    padding: 12px;
+    border: 1px solid #304565;
+    border-radius: 8px;
+    background: #16233b;
+    color: white;
+    text-align: left;
+    cursor: pointer;
+}
+
+.hasil-lokasi:hover {
+    background: #1a3a66;
+}
+
+#status {
+    margin-top: 10px;
+    color: #aab8d0;
+    font-size: 13px;
+}
+
+
+/* ==================================
+   PRAKIRAAN PER JAM
+================================== */
+
+.jam {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.jam div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+}
+
+.jam span,
+.jam small {
+    font-size: 12px;
+    color: #c5d3ea;
+}
+
+.jam b {
+    font-size: 20px;
+}
+
+
+/* ==================================
+   PERBANDINGAN KOTA
+================================== */
+
+.kota li {
+    gap: 8px;
+}
+
+.kota span {
+    text-align: center;
+    flex: 1;
+}
+
+.kota b {
+    font-size: 14px;
+}
+
+footer {
+    margin-top: 30px;
+    padding: 15px 0;
+    border-top: 1px solid #22314d;
+    text-align: center;
+    color: #aab8d0;
+    font-size: 12px;
+}
+
+
+/* ==================================
+   RESPONSIVE MOBILE
+================================== */
+
+@media (max-width: 480px) {
+
+    #form-pencarian {
+        flex-direction: column;
+    }
+
+    #form-pencarian button {
+        width: 100%;
+    }
+
+    .jam {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .kota li {
+        font-size: 13px;
+    }
+
+}
