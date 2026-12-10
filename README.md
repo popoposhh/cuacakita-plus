@@ -29,7 +29,10 @@ Fitur utama:
 
 ## Tampilan Aplikasi
 
-(Tempel screenshot aplikasi di sini)
+
+
+
+
 
 ## Teknologi
 
